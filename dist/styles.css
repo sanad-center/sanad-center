@@ -289,3 +289,12 @@ table.grid tr:last-child td { border-bottom: none; }
 .dept-card:active { transform: scale(.98); }
 .dept-card .dc-name { font-weight: 800; font-size: 14px; margin-bottom: 6px; color: var(--teal-dark); }
 .dept-card .dc-nums { display: flex; flex-direction: column; gap: 3px; font-size: 12px; color: var(--ink2); }
+
+/* تقرير كل قسم على حدة */
+.dept-report-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; }
+.dept-report { border: 1.5px solid var(--line); border-radius: 14px; padding: 12px; }
+.dept-report.total { background: var(--teal-soft); border-color: var(--teal); }
+.dept-report .dr-name { font-weight: 800; font-size: 14px; margin-bottom: 8px; }
+.dept-report .dr-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
+.dept-report .dr-grid span { display: block; font-size: 11px; color: var(--ink2); }
+.dept-report .dr-grid b { font-size: 15px; }
