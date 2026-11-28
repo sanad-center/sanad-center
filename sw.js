@@ -1,4 +1,5 @@
 const CACHE = 'sanad-20261128r3';
+const DATA_CACHE = 'sanad-data-v1';
 const ASSETS = [
   './',
   './index.html',
@@ -25,7 +26,22 @@ self.addEventListener('activate', (e) => {
 
 self.addEventListener('fetch', (e) => {
   const url = new URL(e.request.url);
-  if (e.request.method !== 'GET' || url.origin !== location.origin) return;
+  if (e.request.method !== 'GET') return;
+
+  // Supabase REST reads: network first, cached copy when offline
+  if (url.hostname.endsWith('.supabase.co') && url.pathname.indexOf('/rest/v1/') === 0) {
+    e.respondWith(
+      fetch(e.request)
+        .then((res) => {
+          if (res.ok) { const copy = res.clone(); caches.open(DATA_CACHE).then((c) => c.put(e.request, copy)); }
+          return res;
+        })
+        .catch(() => caches.match(e.request).then((hit) => hit || new Response('[]', { status: 200, headers: { 'Content-Type': 'application/json' } })))
+    );
+    return;
+  }
+
+  if (url.origin !== location.origin) return;
 
   // Navigations: network first, cache fallback (never serve a stale shell)
   if (e.request.mode === 'navigate') {
