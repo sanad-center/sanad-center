@@ -317,3 +317,15 @@ table.grid tr:last-child td { border-bottom: none; }
   .list-row > .avatar + .grow ~ .muted { display: none; }
   .list-row .btn-row { flex-wrap: wrap; }
 }
+
+/* ===== قواعد موبايل عامة (r58): منع تكسير الأسماء والتجاوز ===== */
+.name, .sub, .card h2, .card h3, .kv b, .kv span, .chip { overflow-wrap: anywhere; word-break: normal; hyphens: none; }
+.chip, .btn, .btn-sm { white-space: nowrap; }
+.content, .card { max-width: 100%; }
+.content img, .content canvas, .content svg { max-width: 100%; height: auto; }
+.tip-line button { min-width: 36px; min-height: 36px; font-size: 15px; }
+.bar-chart { overflow-x: auto; max-width: 100%; }
+@media (max-width: 420px) {
+  .bar { width: 10px; }
+  .btn-sm { min-height: 34px; }
+}
