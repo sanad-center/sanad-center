@@ -159,3 +159,9 @@ table.grid tr:last-child td { border-bottom: none; }
   body { background: #fff; }
   .card, .stat { box-shadow: none; border: 1px solid #ddd; }
 }
+
+/* حالة الاتصال والمزامنة */
+.netchip { font-size: 11px; padding: 3px 10px; border-radius: 999px; font-weight: 700; flex: none; }
+.netchip.on { background: rgba(255,255,255,.16); color: #d9f2e4; }
+.netchip.off { background: #b45309; color: #fff; }
+.netchip.sync { background: #1d84a8; color: #fff; }
