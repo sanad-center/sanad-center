@@ -165,3 +165,71 @@ table.grid tr:last-child td { border-bottom: none; }
 .netchip.on { background: rgba(255,255,255,.16); color: #d9f2e4; }
 .netchip.off { background: #b45309; color: #fff; }
 .netchip.sync { background: #1d84a8; color: #fff; }
+
+/* ===== الحركة والأنيميشن ===== */
+@keyframes fadeUp { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@keyframes popIn { from { opacity: 0; transform: scale(.92); } to { opacity: 1; transform: scale(1); } }
+@keyframes slideUp { from { opacity: 0; transform: translateY(46px); } to { opacity: 1; transform: none; } }
+@keyframes scrimIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes shimmer { from { background-position: 200% 0; } to { background-position: -200% 0; } }
+@keyframes bob { 0%, 100% { transform: translateY(0); } 40% { transform: translateY(-3px); } }
+@keyframes growBar { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+@keyframes toastIn { from { opacity: 0; transform: translateX(50%) translateY(16px) scale(.95); } to { opacity: 1; transform: translateX(50%) translateY(0) scale(1); } }
+@keyframes pulseDot { 0%, 100% { opacity: .35; } 50% { opacity: 1; } }
+
+/* انتقال الصفحات */
+.page-anim { animation: fadeUp .32s ease both; }
+
+/* دخول الكروت */
+.card { animation: fadeUp .38s ease both; }
+.stats .stat { animation: fadeUp .4s ease both; }
+.stats .stat:nth-child(2) { animation-delay: .04s; }
+.stats .stat:nth-child(3) { animation-delay: .08s; }
+.stats .stat:nth-child(4) { animation-delay: .12s; }
+.stats .stat:nth-child(5) { animation-delay: .16s; }
+.stats .stat:nth-child(6) { animation-delay: .2s; }
+.stats .stat:nth-child(n+7) { animation-delay: .24s; }
+.stat .n { animation: popIn .45s ease both; display: inline-block; }
+
+/* أزرار وتفاعل */
+.btn { transition: transform .15s ease, box-shadow .15s ease, filter .15s ease; }
+.btn:hover { transform: translateY(-1px); filter: brightness(1.05); }
+.btn:active { transform: scale(.96); }
+.tabs button { transition: all .18s ease; }
+.tabs button:active { transform: scale(.95); }
+.chip { animation: popIn .25s ease both; }
+.alert-row { animation: fadeUp .3s ease both; }
+.list-row { transition: background .15s ease; }
+.clickable { transition: background .15s ease, transform .15s ease; }
+.clickable:active { transform: scale(.99); }
+
+/* القائمة الجانبية */
+.sidebar a { transition: background .18s ease, transform .18s ease; }
+.sidebar a span { display: inline-block; transition: transform .2s ease; }
+.sidebar a:hover span { transform: scale(1.15) rotate(-6deg); }
+.sidebar a.active span { animation: bob 2.2s ease-in-out infinite; }
+.iconbtn { transition: transform .18s ease; }
+.iconbtn:active { transform: scale(.88); }
+
+/* المودال والتوست */
+.modal-scrim { animation: scrimIn .2s ease both; }
+.modal { animation: slideUp .28s cubic-bezier(.2,.9,.3,1.1) both; }
+.toast { animation: toastIn .3s cubic-bezier(.2,.9,.3,1.2) both; }
+
+/* الرسم البياني والتقدم */
+.bar { transform-origin: bottom; animation: growBar .5s ease both; }
+.progress i { transition: width .7s ease; }
+
+/* هيكل التحميل */
+.skel { border-radius: 12px; background: linear-gradient(90deg, #e7edec 25%, #f4f8f7 50%, #e7edec 75%); background-size: 200% 100%; animation: shimmer 1.3s linear infinite; }
+.skel-row { height: 52px; margin-bottom: 10px; }
+.skel-bar { height: 14px; margin-bottom: 8px; }
+.skel-stat { height: 76px; }
+
+/* نقطة الاتصال */
+.netchip.sync { animation: pulseDot 1s ease-in-out infinite; }
+
+/* تقليل الحركة */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
