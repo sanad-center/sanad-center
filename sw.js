@@ -1,9 +1,9 @@
-const CACHE = 'sanad-20261128r2';
+const CACHE = 'sanad-20261128r3';
 const ASSETS = [
   './',
   './index.html',
-  './styles.css?v=20261128r2',
-  './app.js?v=20261128r2',
+  './styles.css?v=20261128r3',
+  './app.js?v=20261128r3',
   './logo.png',
   './favicon.png',
   './manifest.json',
