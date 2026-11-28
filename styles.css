@@ -329,3 +329,6 @@ table.grid tr:last-child td { border-bottom: none; }
   .bar { width: 10px; }
   .btn-sm { min-height: 34px; }
 }
+
+/* toast: رسالة الخطأ الطويلة تاخد عرض الشاشة بدل ما تتضغط */
+.toast { width: max-content; max-width: calc(100vw - 24px); border-radius: 16px; text-align: center; line-height: 1.6; overflow-wrap: anywhere; }
