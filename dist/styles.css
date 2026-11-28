@@ -347,3 +347,10 @@ button:not(:disabled):active, .btn:active { transform: scale(.96); }
 .topbar .logo, .topbar .logo-img { background: transparent !important; border-radius: 0 !important; object-fit: contain; box-shadow: none; }
 #sfx-toggle { position: fixed; bottom: 14px; left: 14px; z-index: 25; width: 38px; height: 38px; border-radius: 50%; border: none; background: rgba(20,38,78,.78); color: #fff; font-size: 17px; line-height: 1; box-shadow: 0 2px 10px rgba(0,0,0,.2); padding: 0; opacity: .85; }
 @media print { #sfx-toggle { display: none; } }
+
+#welcome { position: fixed; inset: 0; z-index: 200; background: linear-gradient(160deg, #14264e, #1f82aa); color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; text-align: center; padding: 24px; transition: opacity .4s ease; }
+#welcome.out { opacity: 0; pointer-events: none; }
+#welcome img { width: 150px; height: 150px; object-fit: contain; background: #fff; border-radius: 50%; padding: 4px; }
+#welcome h1 { font-size: 26px; margin: 6px 0 0; }
+#welcome p { margin: 0; opacity: .85; font-size: 17px; letter-spacing: .5px; }
+#welcome .btn { margin-top: 14px; min-width: 200px; background: #fff; color: #14264e; font-size: 17px; }
