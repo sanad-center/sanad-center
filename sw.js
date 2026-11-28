@@ -1,4 +1,4 @@
-const CACHE = 'sanad-20261128r41';
+const CACHE = 'sanad-20261128r42';
 const DATA_CACHE = 'sanad-data-v1';
 const ASSETS = [
   './',
