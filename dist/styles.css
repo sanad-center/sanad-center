@@ -354,3 +354,4 @@ button:not(:disabled):active, .btn:active { transform: scale(.96); }
 #welcome h1 { font-size: 26px; margin: 6px 0 0; }
 #welcome p { margin: 0; opacity: .85; font-size: 17px; letter-spacing: .5px; }
 #welcome .btn { margin-top: 14px; min-width: 200px; background: #fff; color: #14264e; font-size: 17px; }
+#welcome p.sub { font-size: 14px; opacity: .7; margin-top: -6px; }
