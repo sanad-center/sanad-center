@@ -298,3 +298,8 @@ table.grid tr:last-child td { border-bottom: none; }
 .dept-report .dr-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
 .dept-report .dr-grid span { display: block; font-size: 11px; color: var(--ink2); }
 .dept-report .dr-grid b { font-size: 15px; }
+
+/* تلميح الشاشة */
+.tip-line { display: flex; justify-content: space-between; align-items: center; gap: 8px; background: #eef6f5; border: 1px solid #cfe6e3; color: var(--teal-dark); border-radius: 10px; padding: 7px 12px; font-size: 12.5px; margin-bottom: 10px; }
+.tip-line button { background: none; border: none; color: inherit; cursor: pointer; font-size: 13px; padding: 0 4px; }
+@media print { .tip-line { display: none !important; } }
