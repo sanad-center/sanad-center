@@ -314,7 +314,7 @@ table.grid tr:last-child td { border-bottom: none; }
   .list-row .grow { flex: 1 1 calc(100% - 64px); min-width: 0; }
   .list-row .name, .list-row .sub { overflow-wrap: anywhere; word-break: normal; }
   .list-row > :not(.avatar):not(.avatar-img):not(.grow) { margin-inline-start: 52px; max-width: calc(100% - 52px); }
-  .list-row > .avatar + .grow ~ .muted { display: none; }
+  .list-row.clickable > .grow ~ .muted { display: none; }
   .list-row .btn-row { flex-wrap: wrap; }
 }
 
