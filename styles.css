@@ -238,3 +238,15 @@ table.grid tr:last-child td { border-bottom: none; }
 .chip.settled { background: #e0f2e9; color: #15803d; }
 .chip.pkg { background: #e3e8fb; color: #3b4a9a; }
 .ledger-line { background: var(--teal-soft); border-radius: 10px; padding: 8px 12px; font-size: 13px; margin: 8px 0; display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+
+/* ===== كشوفات الطباعة (كشف اليوم / الرواتب الشهري) ===== */
+.sheet-head { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 10px; font-size: 14px; }
+.sheet-inp { border: none; border-bottom: 1px dashed var(--ink2); background: transparent; font: inherit; min-width: 120px; }
+.sheet-docconf { margin-bottom: 8px; font-size: 13px; }
+.sheet-table th, .sheet-table td { font-size: 13px; }
+@media print {
+  .sheet-print .card, .sheet-print { border: none !important; box-shadow: none !important; }
+  .no-border-print { border-bottom: 1px solid #000 !important; }
+  .sheet-table th, .sheet-table td { font-size: 11px; padding: 4px 6px; }
+  @page { size: A4 landscape; margin: 10mm; }
+}
