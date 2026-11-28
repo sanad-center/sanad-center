@@ -307,3 +307,13 @@ table.grid tr:last-child td { border-bottom: none; }
 .tip-line { display: flex; justify-content: space-between; align-items: center; gap: 8px; background: #eef6f5; border: 1px solid #cfe6e3; color: var(--teal-dark); border-radius: 10px; padding: 7px 12px; font-size: 12.5px; margin-bottom: 10px; }
 .tip-line button { background: none; border: none; color: inherit; cursor: pointer; font-size: 13px; padding: 0 4px; }
 @media print { .tip-line { display: none !important; } }
+
+/* كروت القوائم على الموبايل: الاسم ياخد عرض كامل والشارات تحته */
+@media (max-width: 699px) {
+  .list-row { flex-wrap: wrap; row-gap: 6px; }
+  .list-row .grow { flex: 1 1 calc(100% - 64px); min-width: 0; }
+  .list-row .name, .list-row .sub { overflow-wrap: anywhere; word-break: normal; }
+  .list-row > :not(.avatar):not(.grow) { margin-inline-start: 52px; max-width: calc(100% - 52px); }
+  .list-row > .avatar + .grow ~ .muted { display: none; }
+  .list-row .btn-row { flex-wrap: wrap; }
+}
