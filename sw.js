@@ -1,10 +1,10 @@
-const CACHE = 'sanad-20261128r3';
+const CACHE = 'sanad-20261128r4';
 const DATA_CACHE = 'sanad-data-v1';
 const ASSETS = [
   './',
   './index.html',
-  './styles.css?v=20261128r3',
-  './app.js?v=20261128r3',
+  './styles.css?v=20261128r4',
+  './app.js?v=20261128r4',
   './logo.png',
   './favicon.png',
   './manifest.json',
