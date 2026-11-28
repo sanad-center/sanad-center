@@ -83,6 +83,9 @@ input, select, textarea { font-family: inherit; font-size: 15px; }
 }
 .field input:focus, .field select:focus, .field textarea:focus { outline: 2px solid var(--teal-soft); border-color: var(--teal); }
 .frow { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+@media (max-width: 620px) { .frow { grid-template-columns: 1fr; } }
+.frow > *, .frow3 > *, .field { min-width: 0; }
+.frow input, .frow select, .frow3 input, .frow3 select, .field input, .field select, .field textarea { min-width: 0; }
 .frow3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; }
 @media (max-width: 560px) { .frow3 { grid-template-columns: 1fr 1fr; } }
 
@@ -124,6 +127,7 @@ table.grid tr:last-child td { border-bottom: none; }
 .list-row .grow { flex: 1; min-width: 0; }
 .list-row .name { font-weight: 700; }
 .list-row .sub { font-size: 12.5px; color: var(--ink2); }
+.list-row .name, .list-row .sub { overflow-wrap: break-word; }
 .avatar { width: 40px; height: 40px; border-radius: 12px; background: var(--teal-soft); color: var(--teal-dark); display: flex; align-items: center; justify-content: center; font-weight: 800; flex: none; }
 
 .bar-chart { display: flex; align-items: flex-end; gap: 8px; height: 140px; padding-top: 10px; }
