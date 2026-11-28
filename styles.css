@@ -250,3 +250,11 @@ table.grid tr:last-child td { border-bottom: none; }
   .sheet-table th, .sheet-table td { font-size: 11px; padding: 4px 6px; }
   @page { size: A4 landscape; margin: 10mm; }
 }
+
+/* ===== تحسين المودال على الموبايل ===== */
+.modal-head { position: sticky; top: -20px; background: #fff; z-index: 5; padding: 4px 0 8px; margin: -4px 0 6px; border-bottom: 1px solid var(--line); }
+.modal { overscroll-behavior: contain; -webkit-overflow-scrolling: touch; }
+@media (max-width: 699px) {
+  .modal { max-height: 100dvh; padding-bottom: calc(20px + env(safe-area-inset-bottom)); }
+  .modal .btn-block { position: sticky; bottom: 0; }
+}
