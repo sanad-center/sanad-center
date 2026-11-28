@@ -332,3 +332,9 @@ table.grid tr:last-child td { border-bottom: none; }
 
 /* toast: رسالة الخطأ الطويلة تاخد عرض الشاشة بدل ما تتضغط */
 .toast { width: max-content; max-width: calc(100vw - 24px); border-radius: 16px; text-align: center; line-height: 1.6; overflow-wrap: anywhere; }
+
+/* r69: منع خروج الشارات الطويلة عن عرض الشاشة */
+.chip { white-space: normal; max-width: 100%; overflow-wrap: anywhere; }
+.list-row > .grow { min-width: 0; }
+.list-row { flex-wrap: wrap; }
+.list-row > .grow { flex: 1 1 160px; }
