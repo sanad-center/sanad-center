@@ -359,3 +359,5 @@ button:not(:disabled):active, .btn:active { transform: scale(.96); }
 /* r75: عدّادات الأقسام قابلة للضغط */
 .chip-btn { background: #e6f1f5; color: var(--teal-dark); border: none; border-radius: 999px; padding: 4px 12px; font-size: 13px; font-weight: 700; margin-inline-end: 6px; }
 .chip-btn:active { transform: scale(.96); }
+.kv b.pos { color: #15803d; }
+.kv b.neg { color: #b91c1c; }
